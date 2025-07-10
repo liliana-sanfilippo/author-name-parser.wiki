@@ -6,11 +6,3 @@ Welcome to the bibtex-name-parser wiki!
 
 ## Current draft
 
-> PARTICLE? NAME!(-NAME)\*? (NAME)*?
-
-and
-
-> (INITIAL | NAME)!(-(INITIAL | NAME))\*? (INITIAL | NAME)*?
-
-with initial: 
-> LETTER .? 
