@@ -1,5 +1,10 @@
 Welcome to the bibtex-name-parser wiki!
 
+# Dependencies
+
+chai5+ is ESM only, therefore char@4 is needed.
+
+
 # Name parser logic
 
 [Earlier drafts](https://github.com/liliana-sanfilippo/bibtex-name-parser/wiki/Earlier-Darfts)
