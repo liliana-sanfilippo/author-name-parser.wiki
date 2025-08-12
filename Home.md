@@ -2,7 +2,7 @@ Welcome to the bibtex-name-parser wiki!
 
 # Dependencies
 
-chai5+ is ESM only, therefore char@4 is needed.
+chai@5+ is ESM only, therefore chai@4 is needed.
 
 
 # Name parser logic
