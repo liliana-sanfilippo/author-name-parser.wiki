@@ -5,5 +5,4 @@ Welcome to the bibtex-name-parser wiki!
 [Earlier drafts](https://github.com/liliana-sanfilippo/bibtex-name-parser/wiki/Earlier-Darfts)
 
 ## Current draft
-
-<img width="901" height="1351" alt="lexer2" src="https://github.com/user-attachments/assets/b5067bcb-9203-49d2-a71f-112b36a1a096" />
+<img width="901" height="1415" alt="lexer5" src="https://github.com/user-attachments/assets/e277641b-4fe1-42bd-9a54-6229e0a9da12" />
