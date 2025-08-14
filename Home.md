@@ -1,5 +1,8 @@
 Welcome to the bibtex-name-parser wiki!
 
+# Possible Errors
+
+
 # Dependencies
 
 chai@5+ is ESM only, therefore chai@4 is needed.
