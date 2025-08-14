@@ -1,8 +1,8 @@
 Welcome to the bibtex-name-parser wiki!
 
-# Possible Errors
+# Handling Errors and wrong parsing
 
-[Troubleshooting guide[(https://github.com/liliana-sanfilippo/author-name-parser/wiki/Troubleshooting)
+[Troubleshooting guide](https://github.com/liliana-sanfilippo/author-name-parser/wiki/Troubleshooting)
 
 # Dependencies
 
