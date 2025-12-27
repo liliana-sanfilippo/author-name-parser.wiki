@@ -10,6 +10,12 @@ Notes possible solutions for errors or wring parsing you may encounter. This sec
 
 Development of the Grammar. Probably not relevant for users, for my documentation. 
 
+## [Features](https://github.com/liliana-sanfilippo/author-name-parser/wiki/Features)
+
+## [Notes](https://github.com/liliana-sanfilippo/author-name-parser/wiki/Notes)
+
+Notes on adding stuff. 
+
 ## [Notes on dependencies](https://github.com/liliana-sanfilippo/author-name-parser/wiki/Dependencies)
 
 
