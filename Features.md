@@ -9,7 +9,7 @@
 
 ### Nobiliary particles
 
-||| |
+|||
 |--|--|
 |of|af/av/de (la)/du/d'/des/del/do/dos/di/de'/dei/na|
 |from|van/von (der/dem)/da/das|
