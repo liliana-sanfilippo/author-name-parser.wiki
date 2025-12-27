@@ -19,6 +19,18 @@
 |the|al/al-/el/el-|
 |other|dit/tot/thoe/aw|
 
+### (Arabian) Prefixes
+
+|For first names| For last names |
+|--|--|
+|Abu/Umm/Ibn/Bin/Bint|el(-)/al(-)/ash(-)/ad(-)/as(-)/az(-) <br> abu al/abul/abu|
+
+### Apostrophe indication
+
+
+|M' | O' | D' | L' | N' | S' | T' | K' |
+|--|--|--|--|--|--|--|--|
+
 ## Other
 
 |et al.|
