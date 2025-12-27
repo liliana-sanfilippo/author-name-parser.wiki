@@ -4,7 +4,7 @@ Welcome to the bibtex-name-parser wiki!
 
 ## [Troubleshooting guide](https://github.com/liliana-sanfilippo/author-name-parser/wiki/Troubleshooting)
 
-Notes possible solutions for errors or wring parsing you may encounter. This section will be expanded as errors are encountered.
+Notes possible solutions for errors or wrong parsing you may encounter. This section will be expanded as errors are encountered.
 
 ## [Current and former drafts of the language logic](https://github.com/liliana-sanfilippo/bibtex-name-parser/wiki/Earlier-Darfts)
 
